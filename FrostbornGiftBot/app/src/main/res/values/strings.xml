@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Frostborn Gift Bot</string>
+    <string name="a11y_desc">Нужна, чтобы бот мог нажимать на экран и водить джойстиком в игре.</string>
+</resources>
